@@ -639,7 +639,6 @@ export default function GamingWebsite() {
               </Button>
             </div>
 
-            <p className="text-xs text-slate-500 mt-4">Game will open in the same window</p>
           </div>
         </div>
       )}

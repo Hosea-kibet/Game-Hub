@@ -1,5 +1,6 @@
 {
-  "name": "my-v0-project",
+  "name": "gameHub",
+  "description": "A gaming website built with Next.js and Radix UI",
   "version": "0.1.0",
   "private": true,
   "scripts": {
